@@ -2,7 +2,7 @@ import os
 
 LINE = (
     "When the Wi-Fi dies I will finally read the manual, which is in the drawer "
-    "under the takeout menus, which is where all our plans live."
+    "under the takeout menus, so realistically I will order takeout."
 )
 
 
